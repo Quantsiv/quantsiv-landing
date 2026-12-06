@@ -369,6 +369,8 @@ stand until the founder changes them:
   partners: "Interested in becoming a design partner? Contact us:" ("Wil je design partner
   worden? Neem contact met ons op:", "Ti interessa diventare design partner? Contattaci:").
   It is an invitation, not a capability: what a partner receives stays off this site.
+  Since 6 Dec 2026 the line reads "Do you hold data that must stay secret for years? Become a
+  design partner:" (see the target-customer entry below).
   The privacy notice already covers email to any quantsiv.com address ("When you write to us").
 - "How Quantsiv Works" ends with "What a finding looks like", an interactive preview (19 Oct
   2026, the founder's brief): a scan overview, three findings, and three tabs each (the finding,
@@ -737,6 +739,7 @@ stand until the founder changes them:
   no deadlines entry, no roadmap line and no change to a chapter summary, the search title or
   the description. Its wording rules are in "What the page may say".
 - The NSA entry (3 Dec 2026, the founder's pick "NSA's call only" on a decision card, after the AI companies' disclosures on cryptography and the US and UK answers of 1-2 Dec): one deadlines entry, "2 December 2026", "NSA advises moving now", between the October 2026 entry and the FAR rule, quoting the release's audience, "immediately accelerate the transition to post-quantum cryptography" and "Inventory your cryptographic dependencies.", and saying it sets no new date; the release joins the sources. Nothing on the page names the AI findings: never "AI broke RSA" or "AI broke post-quantum cryptography". Dutch and Italian are translations he has not reviewed yet.
+- The target-customer lines (6 Dec 2026, the founder's yes in the thread on the narrative after the crypto news, once the design-partner work settled who Quantsiv targets first: teams that hold data that must stay secret for years, and the software firms that build for them, not cryptography specialists): the intro's last line, his 28 Oct positioning line "Quantsiv is built for regulated-sector software dealing with cryptographic migrations. One migration at a time, in your own CI.", is now his one sentence "Quantsiv is built for teams that hold confidential data, in banking, payments, health and insurance, and for the software firms that build for them." (he cut the draft's second sentence), and the design-partner invitation asks "Do you hold data that must stay secret for years? Become a design partner:". The Italian replaces his own Italian line of 28 Oct; the Dutch and Italian are translations he has not reviewed yet. No company or customer is named.
 - The roadmap of 15 Nov 2026 (the founder's ask that day: the site's roadmap lagged the deck,
   because some later-phase work is already built, "without expose too much our actual plan"; his
   "Yes push" on the draft): the four phases, their dates, the subheading and Phases 3 and 4 are
