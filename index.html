@@ -414,7 +414,7 @@
                                             </div>
                                             <dl class="demo-facts">
                                                 <div><dt>Business context</dt><dd>Customer records must stay secret for 25 years (declared in the repository's <code>quantsiv.yml</code>)</dd></div>
-                                                <div><dt>Why it ranks here</dt><dd>Protects data that must stay confidential for 25 years.</dd></div>
+                                                <div><dt>Why it ranks here</dt><dd>Protects data that must stay confidential for 25 years, as this repository's quantsiv.yml declares for customer-records.</dd></div>
                                                 <div><dt>The risk</dt><dd>RSA-based public-key cryptography is vulnerable to sufficiently capable quantum computers. Data intercepted today may become decryptable in the future if the relevant encryption or key-establishment mechanisms are compromised.</dd></div>
                                                 <div><dt>Move to</dt><dd>Replace RSA encryption/key transport with ML-KEM (FIPS 203) plus an AEAD.</dd></div>
                                                 <div><dt>Authority</dt><dd>EO 14412 (22 Jun 2026): post-quantum key establishment on high-value assets and high-impact systems by 31 Dec 2030. NIST IR 8547 (Oct 2026): quantum-vulnerable key establishment deprecated after 2030 and disallowed after 2035.</dd></div>
@@ -491,7 +491,7 @@
                                             <dl class="demo-facts">
                                                 <div><dt>Found</dt><dd><code>ssl_ecdh_curve X25519MLKEM768:X25519:prime256v1;</code> <span lang="en">X25519MLKEM768</span> is recorded as quantum-safe; <span lang="en">X25519</span> and <span lang="en">ECDH-256</span> (P-256) are not.</dd></div>
                                                 <div><dt>Business context</dt><dd>Customer records must stay secret for 25 years (declared in the repository's <code>quantsiv.yml</code>)</dd></div>
-                                                <div><dt>Why it ranks here</dt><dd>Protects data that must stay confidential for 25 years.</dd></div>
+                                                <div><dt>Why it ranks here</dt><dd>Protects data that must stay confidential for 25 years, as this repository's quantsiv.yml declares for customer-records.</dd></div>
                                                 <div><dt>The risk</dt><dd>A client that cannot use the hybrid group falls back to a classical one. Traffic on those connections can be recorded today and decrypted later.</dd></div>
                                                 <div><dt>Move to</dt><dd>Migrate key establishment to ML-KEM (FIPS 203), deployed as a hybrid with X25519 (e.g. X25519MLKEM768 in TLS) during the transition.</dd></div>
                                             </dl>
